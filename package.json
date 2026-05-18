@@ -1,0 +1,26 @@
+{
+  "name": "saucedemo-e2e-test-suite",
+  "version": "1.0.0",
+  "description": "Comprehensive E2E test suite for saucedemo.com using Cypress framework",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:headless": "cypress run --headless",
+    "test:task1": "cypress run --spec 'cypress/e2e/task1-*.cy.js'",
+    "test:task2": "cypress run --spec 'cypress/e2e/task2-*.cy.js'",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox"
+  },
+  "keywords": [
+    "cypress",
+    "e2e-testing",
+    "automation",
+    "saucedemo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}
